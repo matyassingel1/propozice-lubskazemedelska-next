@@ -1,0 +1,8 @@
+:HL["/propozice-lubskazemedelska-next/_next/static/chunks/0d-y8ylcr1cvg.css","style"]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/4b825e536f0add60-s.p.0diytsp97~my7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/b529365fa126a3f2-s.p.17~hndooavd5u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/c825fd02acae0153-s.p.0js52-zd~6bs8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-lubskazemedelska-next/_next/static/media/d74bdd14d6019bc6-s.p.02x781ca3~dwt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"kfJMUI_1JOpsEANOyV2UK"}
